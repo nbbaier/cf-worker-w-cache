@@ -12,7 +12,7 @@
 	"devDependencies": {
 		"@cloudflare/workers-types": "^4.20260317.1",
 		"@types/node": "^25.5.0",
-		"miniflare": "^4.20260317.3",
+		"miniflare": "^4.20260730.0",
 		"typescript": "^6.0.2"
 	},
 	"dependencies": {
