@@ -15,8 +15,14 @@
 		"miniflare": "^4.20260730.0",
 		"typescript": "^6.0.2"
 	},
+	"overrides": {
+		"fast-xml-parser": "5.12.1",
+		"sharp": "0.35.5",
+		"undici": "7.30.5",
+		"ws": "8.23.4"
+	},
 	"dependencies": {
 		"alchemy": "https://pkg.pr.new/sam-goodwin/alchemy@2d0ee03",
-		"zod": "^4.3.6"
+		"zod": "^4.6.7"
 	}
 }
